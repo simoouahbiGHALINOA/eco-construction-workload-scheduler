@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-construction-workload-scheduler",
+  "iv": "BH6g6Ws3MNmGgQUq",
+  "authTag": "OX2ycFASX6hdZo7_yWw3ug",
+  "ciphertext": "8A1BAgw-rUQ4SzvFVhJubOzLiBbpVMzF3o2OLIUe7u1FNLXM5Lp5pz85UlR0JUB0dt2jWcL3xsiURDGizgF9mb_74eE_IdCbCzaAPipxP-1ocXMfZXvMaRy44-9z7HtKeznepvHIANrI7ZL89cRb-lPLkY1eYYIINC7mINYqHQkbVEn1Kv-ytlwVZViZr4sMqs-fz9qR_zjks-ceWOHwz-Hs8xrkYX8FAhRNJqsbq05V3_QQ7pu2isDYucYvF8VuDe6METcwgyPZH08qI9YTlCHXJsfUWzpR6vu6lR9VDYi9q0HnpMGWNiuL3kn4SVN1NSnztb6EfW3d-5_1wjsr417AVTSGNQBci0_cPXm1-2LLbRdcELP7RrLQQyR8WEkdnu6hm1sV3ifOpr-Lsw7zDVc003CLE_aRj-CugxObPuzhgYEGvJM2DFkXn5oXEcM6D3vnYqNyLeFgu7kXuNyd298YBVP0rUb--PRsGOXyFO32krxbXUdyfwTJVqCd5p40bxxUev9mK9Pk-91qjalKzlQaMvbqA6h2PROH-Gq8Uusj7U42bJjV8F7teiJ0RPo6c3LtFWzDGl_FS4B1IvEnGFUKEoQUexuj5_Up6p-JxewovKaJXWxa8gZ2zethPkdVmPh2j8REjohFktKEbEAywnWeu1bSbPh57kJmE00XqK2UFIYlUSL3S6bF5dAVzcsbyVyd561lnU8x84-I5LobiGEO8XC29-SUZ-M1VcDgSoZuIMRKIHm7IDkpz1Am9UrZXBudH6Ht0ZhT3JTYAUT07J3MpIFp5q3GEUOQcs9FGg",
+  "encryptedAt": "2026-12-11T05:51:42.232Z"
+}
